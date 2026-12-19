@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Shivam Kushwaha - Resume</title>
+<meta name="author" content="Shivam Kushwaha">
+<style>
+  @font-face { font-family: Gloock; src: url('../node_modules/@fontsource/gloock/files/gloock-latin-400-normal.woff2'); }
+  @font-face { font-family: Urbanist; src: url('../node_modules/@fontsource-variable/urbanist/files/urbanist-latin-wght-normal.woff2'); font-weight: 100 900; }
+  @page { size: A4; margin: 15mm 16mm 14mm; }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 500 10.1pt/1.43 Urbanist, sans-serif; color: #1c1815; }
+  h1, h2, h3, p, ul, dl, dd { margin: 0; padding: 0; }
+  h1 { font: 400 30pt/1 Gloock, serif; letter-spacing: -.01em; word-spacing: .06em; }
+  .role { font-size: 13pt; font-weight: 700; margin-top: 5pt; }
+  .reach { margin-top: 5pt; color: #57504a; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font: 400 15pt/1.1 Gloock, serif; margin: 15pt 0 6pt; padding-top: 8pt; border-top: 1px solid #cfc6ba; break-after: avoid; }
+  h3 { font-size: 11pt; font-weight: 750; }
+  .job { margin-top: 9pt; }
+  .job:first-of-type { margin-top: 0; }
+  .line { display: flex; justify-content: space-between; gap: 12pt; break-after: avoid; }
+  .line span { color: #57504a; white-space: nowrap; }
+  .ctx { color: #57504a; break-after: avoid; }
+  ul { padding-left: 12pt; margin-top: 3pt; }
+  li { margin-top: 2.2pt; break-inside: avoid; }
+  dl div { display: grid; grid-template-columns: 84pt 1fr; margin-top: 2.6pt; }
+  dt { font-weight: 750; }
+  .two { display: grid; grid-template-columns: 1fr 1fr; gap: 0 22pt; }
+</style>
+</head>
+<body>
+<h1>Shivam Kushwaha</h1>
+<p class="role">Agentic Automation Lead</p>
+<p class="reach">Noida, India | <a href="tel:+919956389644">+91 99563 89644</a> | <a href="mailto:shivamkushwaha1096@gmail.com">shivamkushwaha1096@gmail.com</a> | <a href="https://www.linkedin.com/in/shivamkushwaha05">linkedin.com/in/shivamkushwaha05</a></p>
+
+<h2>Summary</h2>
+<p>UiPath automation lead with 7+ years of experience delivering enterprise automation across healthcare, manufacturing and airline service processes. I design scalable dispatcher-performer solutions, build conversational agents grounded in company knowledge, and integrate Salesforce, SAP, REST APIs and legacy terminal applications. I work across the full lifecycle, from requirements and solution design to deployment, hypercare and production support, and I mentor junior developers.</p>
+
+<h2>Experience</h2>
+<div class="job">
+  <div class="line"><h3>Technical Lead, HCLTech</h3><span>Sep 2025 to present</span></div>
+  <p class="ctx">Client: a leading US healthcare diagnostics company</p>
+  <ul>
+    <li>Technical lead for end-to-end client onboarding automation across Salesforce, legacy lab and billing terminal systems, PeopleSoft and Orchestrator queues.</li>
+    <li>Designed a four-bot onboarding solution (dispatcher, two system performers and a Salesforce updater) on a decoupled dispatcher-performer architecture.</li>
+    <li>Designed the dispatcher to run every 15 minutes, find new onboarding requests, extract the required data and create queue transactions for downstream processing.</li>
+    <li>Directed development of the performers that automate multi-screen account setup in legacy terminals, with terminal-state validation and business and system exception handling.</li>
+    <li>Designed the updater to write status and completion times back to Salesforce through REST APIs with OAuth authentication.</li>
+    <li>Built UiPath Conversational Agents with Context Grounding, including system prompts, agent tools and on-demand knowledge sync from Orchestrator storage buckets.</li>
+    <li>Led API automation, production debugging, deployment and hypercare, and used Python for data validation, log parsing and API testing.</li>
+    <li>Mentored junior developers on REFramework, dispatcher-performer design and conversational agent practices.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="line"><h3>Associate Consultant, Capgemini</h3><span>Oct 2021 to Aug 2025</span></div>
+  <ul>
+    <li>Developed and supported UiPath automations across SAP, Salesforce, SharePoint, Excel, APIs and document processing.</li>
+    <li>Automated airline ticket invoice processing with Document Understanding and the pre-trained invoice model in AI Center, covering 20 vendor invoice formats with validation and Excel reporting.</li>
+    <li>Automated SAP material updates with layered business checks, recovery logic, logging and email notices for full, partial and failed runs.</li>
+    <li>Built a resume screening agent in UiPath Agent Builder that matches candidates to jobs using context.</li>
+    <li>Worked through the full delivery lifecycle: requirements, solution design, development, testing, deployment and production support.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="line"><h3>RPA Developer, Expedien eSolutions</h3><span>Jul 2020 to Oct 2021</span></div>
+  <ul>
+    <li>Sole RPA developer, leading the company's first RPA adoption: process assessment, feasibility analysis, design documents (PDD and SDD), development and deployment.</li>
+    <li>Ran RPA training and knowledge transfer sessions for internal teams.</li>
+  </ul>
+</div>
+<div class="job">
+  <div class="line"><h3>RPA Developer, Quale Infotech</h3><span>Jul 2019 to Jul 2020</span></div>
+  <ul>
+    <li>Built and maintained UiPath automations for data extraction, application interaction, validation and reporting, and supported them in production.</li>
+  </ul>
+</div>
+
+<h2>Skills</h2>
+<dl>
+  <div><dt>Agentic AI</dt><dd>UiPath Agents, Conversational Agents, Context Grounding, RAG, prompt engineering, agent tools</dd></div>
+  <div><dt>UiPath platform</dt><dd>Studio, Studio Web, Orchestrator, REFramework, queues, assets, triggers, libraries, Action Center</dd></div>
+  <div><dt>Documents</dt><dd>Document Understanding, IXP, AI Center, generative and ML-based extraction</dd></div>
+  <div><dt>Integration</dt><dd>REST APIs, OAuth 2.0, SSO, JSON, Swagger/OpenAPI, Postman, Salesforce REST API</dd></div>
+  <div><dt>Applications</dt><dd>Salesforce, mainframe and terminal applications, SAP, SharePoint, Excel, PeopleSoft</dd></div>
+  <div><dt>Code</dt><dd>Python, VB.NET, basic C#</dd></div>
+</dl>
+
+<div class="two">
+  <div>
+    <h2>Certifications</h2>
+    <ul>
+      <li>UiPath Certified Professional, Automation Developer Professional (UiARD)</li>
+      <li>UiPath Certified Professional, Specialized AI Professional</li>
+      <li>Automation Anywhere Certified Advanced RPA Professional</li>
+    </ul>
+  </div>
+  <div>
+    <h2>Education and awards</h2>
+    <ul>
+      <li>MCA, Galgotias University, 2016 to 2019</li>
+      <li>BCA, CSJM University Kanpur, 2013 to 2016</li>
+      <li>Star Performer award from the client</li>
+      <li>KUDOS award for project milestones and delivery</li>
+    </ul>
+  </div>
+</div>
+</body>
+</html>
